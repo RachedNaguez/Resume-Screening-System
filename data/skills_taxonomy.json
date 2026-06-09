@@ -1,0 +1,93 @@
+{
+  "programming_languages": {
+    "Python": ["python", "python3", "python 3"],
+    "JavaScript": ["javascript", "js", "ecmascript"],
+    "TypeScript": ["typescript", "ts"],
+    "Java": ["java", "java 8", "java 11", "java 17"],
+    "C#": ["c#", "csharp", "c sharp"],
+    "C++": ["c++", "cpp", "c plus plus"],
+    "Go": ["golang", "go lang"],
+    "Rust": ["rust", "rust lang"],
+    "Ruby": ["ruby", "ruby on rails"],
+    "PHP": ["php"],
+    "Swift": ["swift"],
+    "Kotlin": ["kotlin"],
+    "Scala": ["scala"],
+    "R": ["r language", "r programming"],
+    "SQL": ["sql", "tsql", "pl/sql"],
+    "Shell": ["bash", "shell scripting", "zsh"]
+  },
+  "web_frameworks": {
+    "Django": ["django", "django rest"],
+    "Flask": ["flask"],
+    "FastAPI": ["fastapi"],
+    "React": ["react", "reactjs", "react js"],
+    "Angular": ["angular", "angularjs", "angular 2"],
+    "Vue.js": ["vue", "vuejs", "vue js"],
+    "Next.js": ["nextjs", "next js"],
+    "Node.js": ["nodejs", "node js", "node"],
+    "Express": ["express", "expressjs"],
+    "Spring Boot": ["spring", "spring boot"],
+    "ASP.NET": ["asp.net", "aspnet"],
+    "Ruby on Rails": ["rails", "ruby on rails"],
+    "Laravel": ["laravel"],
+    "Svelte": ["svelte"]
+  },
+  "databases": {
+    "PostgreSQL": ["postgresql", "postgres", "psql"],
+    "MySQL": ["mysql"],
+    "MongoDB": ["mongodb", "mongo"],
+    "SQLite": ["sqlite", "sqlite3"],
+    "Redis": ["redis"],
+    "Elasticsearch": ["elasticsearch", "elastic search"],
+    "Cassandra": ["cassandra"],
+    "DynamoDB": ["dynamodb", "dynamo db"],
+    "Oracle": ["oracle", "oracle db"],
+    "SQL Server": ["sql server", "mssql"]
+  },
+  "cloud_devops": {
+    "AWS": ["aws", "amazon web services", "ec2", "s3", "lambda"],
+    "Azure": ["azure", "microsoft azure"],
+    "GCP": ["gcp", "google cloud", "google cloud platform"],
+    "Docker": ["docker", "docker compose"],
+    "Kubernetes": ["kubernetes", "k8s"],
+    "Terraform": ["terraform"],
+    "CI/CD": ["ci/cd", "cicd", "continuous integration", "continuous deployment"],
+    "Jenkins": ["jenkins"],
+    "GitHub Actions": ["github actions"],
+    "Ansible": ["ansible"],
+    "Nginx": ["nginx"]
+  },
+  "data_science": {
+    "Machine Learning": ["machine learning", "ml"],
+    "Deep Learning": ["deep learning", "neural networks"],
+    "TensorFlow": ["tensorflow", "tf"],
+    "PyTorch": ["pytorch"],
+    "Pandas": ["pandas"],
+    "NumPy": ["numpy"],
+    "Scikit-learn": ["scikit-learn", "sklearn"],
+    "Jupyter": ["jupyter", "jupyter notebook"],
+    "NLP": ["nlp", "natural language processing"],
+    "Computer Vision": ["computer vision", "opencv"],
+    "Tableau": ["tableau"],
+    "Power BI": ["power bi", "powerbi"]
+  },
+  "tools": {
+    "Git": ["git", "github", "gitlab", "bitbucket"],
+    "Linux": ["linux", "unix", "ubuntu", "centos"],
+    "REST APIs": ["rest", "rest api", "restful", "restful api"],
+    "GraphQL": ["graphql"],
+    "Agile": ["agile", "scrum", "kanban"],
+    "Jira": ["jira"],
+    "Postman": ["postman"],
+    "VS Code": ["vs code", "vscode", "visual studio code"]
+  },
+  "experience_indicators": {
+    "years_experience": ["years of experience", "years experience", "yr experience", "yrs of experience"],
+    "senior": ["senior", "lead", "principal", "staff"],
+    "junior": ["junior", "entry level", "entry-level"],
+    "internship": ["intern", "internship"],
+    "management": ["manager", "management", "team lead", "tech lead"],
+    "architect": ["architect", "solution architect", "software architect"]
+  }
+}
